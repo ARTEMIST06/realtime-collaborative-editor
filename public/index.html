@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Realtime Collaborative Editor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Realtime Collaborative Editor</h1>
+    <div class="join-bar">
+      <label>Name <input id="name" value="Alice" /></label>
+      <label>Room <input id="room" value="default" /></label>
+      <button id="joinBtn">Join room</button>
+      <span id="status">not connected</span>
+    </div>
+  </header>
+  <main>
+    <section class="editor-pane">
+      <textarea id="editor" placeholder="Join a room, then type here. Open this page in a second tab/window with another name to edit together." disabled></textarea>
+      <p class="hint">Document version: <span id="version">0</span></p>
+    </section>
+    <aside>
+      <h2>Presence</h2>
+      <ul id="users"></ul>
+      <p class="hint">Remote selections (cursor-lite) are shown next to each name as character offsets.</p>
+    </aside>
+  </main>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

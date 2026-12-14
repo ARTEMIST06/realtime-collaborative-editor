@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "description": "Multi-client realtime collaborative text editor with rooms, presence and versioned patch sync (Express + Socket.IO)",
+  "devDependencies": {
+    "socket.io-client": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "main": "src/server.js",
+  "name": "realtime-collaborative-editor",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/integration.test.js"
+  },
+  "version": "1.0.0"
+}
